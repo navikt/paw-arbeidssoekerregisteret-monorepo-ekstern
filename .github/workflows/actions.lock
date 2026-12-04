@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/egenvurdering-api-db.yaml':
@@ -18,7 +18,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/egenvurdering-dialog-tjeneste-db.yaml':
@@ -29,49 +29,49 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/eksternt-api.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/ledigestillinger-api.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/microfrontend-toggler.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/mine-stillinger.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/oppslag-api-v2.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/profilering.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.7'
+        - 'nais/attest-sign@v2.1.9'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
 dependencies:
@@ -141,15 +141,15 @@ dependencies:
         commit: 'sha1-7c6bc770dae815cd3e89ee6cdf493a5fab2cc093'
         owner_id: 71461757
         repo_id: 407242578
-    'nais/attest-sign@v2.1.7':
-        ref: 'v2.1.7'
-        commit: 'sha1-7e00e8439c266ec6d28b7f429d607e35e20acf6f'
+    'nais/attest-sign@v2.1.9':
+        ref: 'v2.1.9'
+        commit: 'sha1-bd2c77d4b9823efbb63458e643ea4d5acab15734'
         owner_id: 29488289
         repo_id: 617411776
         uses:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
             - 'aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25'
-            - 'oras-project/setup-oras@5e2f2482b30b0cb3e14e67f89a80c88c659a7c63'
+            - 'oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128'
             - 'sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532'
     'nais/deploy@v3':
         ref: 'v3'
@@ -177,9 +177,9 @@ dependencies:
         commit: 'sha1-cc4e4226c3c8e819ded324ecd8608fd905347428'
         owner_id: 29488289
         repo_id: 1048418871
-    'oras-project/setup-oras@5e2f2482b30b0cb3e14e67f89a80c88c659a7c63':
-        ref: 'v2.0.3'
-        commit: 'sha1-5e2f2482b30b0cb3e14e67f89a80c88c659a7c63'
+    'oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128':
+        ref: 'v2.0.4'
+        commit: 'sha1-ac735097e22fe643015b0d19645f7c9a69942128'
         owner_id: 81890686
         repo_id: 590286646
     'sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532':
