@@ -7,7 +7,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/egenvurdering-api-db.yaml':
@@ -18,7 +18,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/egenvurdering-dialog-tjeneste-db.yaml':
@@ -29,49 +29,49 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/eksternt-api.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/ledigestillinger-api.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/microfrontend-toggler.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/mine-stillinger.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/oppslag-api-v2.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
     '.github/workflows/profilering.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-java@v6.3.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
-        - 'nais/attest-sign@v2.1.5'
+        - 'nais/attest-sign@v2.1.7'
         - 'nais/deploy@v3'
         - 'nais/login@v0'
 dependencies:
@@ -141,9 +141,9 @@ dependencies:
         commit: 'sha1-7c6bc770dae815cd3e89ee6cdf493a5fab2cc093'
         owner_id: 71461757
         repo_id: 407242578
-    'nais/attest-sign@v2.1.5':
-        ref: 'v2.1.5'
-        commit: 'sha1-c93befb357f8c0a18f5e96119729907b09cd45b4'
+    'nais/attest-sign@v2.1.7':
+        ref: 'v2.1.7'
+        commit: 'sha1-7e00e8439c266ec6d28b7f429d607e35e20acf6f'
         owner_id: 29488289
         repo_id: 617411776
         uses:
