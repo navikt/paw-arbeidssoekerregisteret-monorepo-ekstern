@@ -7,27 +7,44 @@ on:
       - "apps/egenvurdering-dialog-tjeneste/nais/postgres-prod.yaml"
       - ".github/workflows/egenvurdering-dialog-tjeneste-db.yaml"
 jobs:
+  verify-actions-lock:
+    name: Verify Actions lockfile
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify Actions lockfile
+        uses: github/gh-actions-lock@verify/v0.5.1
+        with:
+          args: --verify-local
   deploy-dev:
+    needs: verify-actions-lock
     runs-on: ubuntu-latest
     permissions:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: nais/setup@v1
+      - uses: actions/checkout@v7.0.1
+      - uses: nais/setup@v1.0.4
         with:
           team: paw
       - name: Apply Postgres
         run: nais apply apps/egenvurdering-dialog-tjeneste/nais/postgres-dev.yaml --environment dev-gcp
   
   deploy-prod:
+    needs: verify-actions-lock
     runs-on: ubuntu-latest
     permissions:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: nais/setup@v1
+      - uses: actions/checkout@v7.0.1
+      - uses: nais/setup@v1.0.4
         with:
           team: paw
       - name: Apply Postgres
