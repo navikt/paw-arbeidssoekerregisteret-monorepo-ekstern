@@ -149,4 +149,4 @@ spec:
             value: "on"
           - name: "pgaudit.log_relation"
             value: "on"
-        diskSize: 13
+        diskSize: 20
